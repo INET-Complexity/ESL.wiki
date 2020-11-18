@@ -1,8 +1,7 @@
 In this document we make suggestions to make developing new features easier. 
 One prerequisite is that all dependencies are installed on your development machine, and that they can be found through the environment path variable:
 
-See: [Installing dependencies](TODO)
-
+See: [Installing Dependencies](TODO)
 
 # You want to contribute Python or C++ code, and use it from Python
 
@@ -17,7 +16,7 @@ We suggest the following steps when developing new features for ESL
 
 # You contribute C++ code, and use it from C++ exclusively
 
-1. Most modern IDE's support cmake projects nowadays, even the latest version of Microsoft Visual Studio does so. If needed, it is also possible to use cmake to generate project files. For example on Windows, one could use [cmake-gui](https://cmake.org/runningcmake/) to do so, or use the command line interface:
+1. Most modern IDE's support cmake projects nowadays, even the latest version of Microsoft Visual Studio does so. So try opening the project folder in your IDE directly. If needed, it is also possible to use cmake to generate project files. For example on Windows, one could use [cmake-gui](https://cmake.org/runningcmake/) to do so, or use the command line interface:
 
 ```    cmake -G "Visual Studio 16 2019" -A x64 ../" ```
 
