@@ -1,7 +1,7 @@
 In this document we make suggestions to make developing new features easier. 
 One prerequisite is that all dependencies are installed on your development machine, and that they can be found through the environment path variable:
 
-See: [Installing Dependencies](TODO)
+See: [Installing Dependencies](https://github.com/INET-Complexity/ESL/wiki/Installing-Dependencies)
 
 # You want to contribute Python or C++ code, and use it from Python
 
